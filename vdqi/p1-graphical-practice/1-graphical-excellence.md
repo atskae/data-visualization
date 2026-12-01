@@ -58,3 +58,86 @@ Data maps, the combination of statistics and cartography, first appeared in the 
 
 Computers allow an enormous density of information compared to Halley's wind map from 1686
 * [Mapping the galaxies of the universe](https://ui.adsabs.harvard.edu/abs/1977AJ.....82..249S/abstract)
+* 1.3 million galaxies
+* Darker the tone, the greater number of galaxies
+
+## Time Series
+
+The earliest known time series from the 10th or 11th century plots the planetary orbits created by an anonymous astronomer:
+
+![Planetary orbits time series](https://www.researchgate.net/profile/Grace-Rumantir/publication/2797556/figure/fig1/AS:279556704489474@1443662920253/Graph-of-an-early-time-series-dates-from-the-tenth-or-eleventh-century.png)
+
+* First known attempt to show changing values over time
+
+The next known time series was plottted 800 years later in the late 1700s by Johann Heinrich Lambert plotting soil temperature vs. depth:
+
+![Soil temperature vs. depth](images/Lamberts-chart-of-soil-temperatures-1779.png)
+
+(p.29) A time series from July 1979 plots radio wave emissions from Jupiter, data collected by the Voyager 2
+* Was able to find the northern and southern radio source on Jupiter based on the maximum intensity of the radio waves (peak) that were visualized
+* 453,600 instrument samples of 8-bits each (~3.6 billion bits), were reduced/averaged to 18,900 points that were plotted
+
+Best to use time-series plots for big data sets with large variability
+* No point in plotting a graph that can be best summarized with 1-2 numbers
+* Data graphics in general should be used for complex, rich, statistically-difficult(?) datasets
+
+New York City weather chart in 2003:
+
+![NYC weather 2003](https://www.edwardtufte.com/wp-content/uploads/bboard/images/00014g-836.jpg)
+
+* Can easily see what weather to expect in the next year
+* Successfully organizes a large collection of numbers that can easily be compared
+
+French scientist E.J. Marey's graphical train schedule of Paris to Lyon created in the 1880s:
+
+![Marey's train schedule](https://badriadhikari.github.io/data-viz-workshop-2021/minards/marey-train-schedule.png)
+
+* Time of day on the horizontal axis, distance on the vertical axis
+* Steeper slope = faster the train
+* The stations on the vertical axies are proportionally placed based on their actual distnace apart
+* Intersections of lines indicates two trains passing each other, going in opposite directions
+
+(found this [data-vis workshop from 2021](https://badriadhikari.github.io/data-viz-workshop-2021/minards/) which seems to go through Tufte material, such as this train map)
+
+* 🗣️ Discussion: why do you think this type of train map did not catch on in future transit information?
+    * 💡 Use this train time table design to plot existing train times (MetroNorth, NYC subway, LIRR)
+    * 💡 What if we represented qubit connectivity this way? (ex. what is the fastest path from qubit X to qubit y)
+
+The two major inventors of modern data graphics:
+* J.H. Lambert (1728-1777): Swiss-German scientist and mathematician
+* William Playfair (1759-1823): Scottish political economist
+    * Published the earliest known time series of economic data in his book [*The Commerical and Political Atlas* (1786)](https://archive.org/details/bim_eighteenth-century_the-commercial-and-polit_playfair-william_1787/mode/2up)
+
+    ![Imports and Exports, England](https://upload.wikimedia.org/wikipedia/commons/4/4f/1786_Playfair_-_1_Chart_of_all_the_import_and_exports_to_and_from_England_from_the_year_1700_to_1782.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+    * He stated that graphics allowed the viewer to easily compare values and *retain* the meaning of the data, as opposed to a table of numbers
+
+Playfair invented the bar chart, the first published in his book on imports/exports of Scotland:
+
+![Import and exports, Scotland](https://flourish.studio/images/blog/playfair-bar.jpg)
+* The only plot in his book that wasn't a time series
+* Imports were represented as cross-hatched bars, exports as solid bars
+* 17 countries, sorted by volume of trade
+* Interestingly the horizontal axis is at the top, which might be related to being easier to draw the rest of the plot by hand
+* Zero is represented by an absense of a bar and a "0"
+* The x-axis was always placed on the right-side (which might be related to Playfair's left-handedness)
+* 🗣️ Interesting to think about the contraints of a plot from having to create it by hand
+
+Playfair's last book plotted price of wheat vs. wages of workers, across which British king/queen ruled at the time:
+
+![Wheat prices vs. wages](https://www.researchgate.net/profile/Yvonne-Jansen/publication/281533761/figure/fig1/AS:614343674703882@1523482354641/Chart-by-William-Playfair-1821-showing-the-price-of-wheat-and-weekly-wages.png)
+
+* Price of wheat as bar chart, and wage as line graph
+    * 🗣️ Interesting to mix bar and line in one plot, maybe to visually contrast prices vs. wages more (as opposed to using two line graphs)
+* Showed that wheat was never cheap, even if wages increased over time
+
+E.J. Marey (1830-1904) also pioneered different types of visual time series
+* History/geneology of English royalty
+* Stop motions of animals and humans
+    ![Animals in motion](https://www.researchgate.net/profile/Kurt-Schwenk/publication/44614836/figure/fig1/AS:277517580685329@1443176755291/Examples-of-Etienne-Jules-Mareys-application-of-his-own-motion-picture-technology.png)
+
+Time-series plots can be potentially misleading, as the passage of time is not always the real cause of change
+* Notable exceptions: outgoing mail vs. election timing (p37)
+* Additional variables can be added to add causal explanation to a graphic
+    * (p38) -> Breaks down the Total Retail Sales by seasonal changes, holiday variation, irregularies(?)
+
+Before and after time-series to illustrate some breaking point (p39)
