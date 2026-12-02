@@ -141,3 +141,55 @@ Time-series plots can be potentially misleading, as the passage of time is not a
     * (p38) -> Breaks down the Total Retail Sales by seasonal changes, holiday variation, irregularies(?)
 
 Before and after time-series to illustrate some breaking point (p39)
+
+## Narrative Graphics of Space and Time
+* Can add a spatial dimension to a time-series to enhance the explanatory power of the data graphic
+
+Charles Joseph Minard (1781-1870), French civil engineer, illustrates this time-series in 1869 of the losses of Napoleon Army in Russia in 1812.
+
+![Minard - Napoloeon Russia Campaign](https://upload.wikimedia.org/wikipedia/commons/2/29/Minard.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
+
+* The thickness of the tan line indicates the size of Napoleon's army. Starting on the left side of the map near the Polish-Russian border, the Grand Army consisted of 422,000 soliders when Napoleon invaded Russia in June 1812
+* On the right-most side of the map, the army reaches Moscow, with only 100,000 troops left
+* The black line represents Napoloeon's retreat, with various markers linked to the bottom of what the temperature was at that time
+    * Can see that many troops died of the severe cold on the retreat
+    * Can see that crossing the Berezina River at the temperature resulted in a severe loss
+* Napoleon returned to Poland with an army of 10,000
+
+* Good graphics can show multivariate data without overwhelming the viewer and obscuring the message
+    * Minard's Napoleon Russia Campaign chart shows 6 variables: army size, location (2D), army's direction of movement, and temperatures across dates
+
+### Air pollutants
+Another space-time graphic by Gregory J. McRae at CalTech in 1979
+* (p42) 3D representation of 6 counties in California, measuring the volume of three air pollutants throghout the day
+* Example of using a **small multiple**: re-using the same base template to represent different air pollulants
+    * Viewers can easily understand other air pollutant data having already seen the first air pollutant plot
+    * Constant template make is easier to compare values across pollutants
+
+### Lifecycle of a Beetle
+![Lifecycle of a beetle](https://www.researchgate.net/profile/Molly-Brown-11/publication/234609031/figure/fig2/AS:487757056352258@1493301752937/The-life-cycle-of-the-Japanese-Beetle-By-L-Hugh-Newman-in-Man-and-Insects-London.png)
+
+* Time-dimension across the y-axis, and physical height of the ground on the x-axis
+
+
+## More Abstract Designs: Relational Graphics
+* It was not obvious to take maps, represented by latitude and longitude, and use other abstract measurement that was not related to geography
+    * Example: Playfair discussed representing the money spent by the Navy by literaly laying down rows of guineas (British currency coins from 1663-1814) for each year
+
+Playfair published [*The Statistical Breviary*](https://archive.org/details/statisticalbrev00playgoog/page/n20/mode/2up) which tries to step away from any physical analog in his plots, and rather use the data graphic as a design itself
+* First application of the pie chart:
+    ![Population vs tax revenue](https://upload.wikimedia.org/wikipedia/commons/a/a1/Playfair_piecharts.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)
+    * Circle area = size of the country/empire
+    * Left vertical line = population
+    * Right vertical line = tax revenue
+    * Dotted line connecting the left and right vertical lines to connect the lines of the same country/empire
+        * The ascent or descent of this line represent the tax burden experienced by the population
+        * Example: can see the excessive tax burden in the British Empire (6th circle from the right)
+
+
+## Principles of Graphical Excellence
+* Presentation of *interesting* data
+* Complex ideas are communicated clearly, quickly, and precisely
+* Instill the viewer with many ideas with the least amount of time, space, and ink
+* Multivariate data
+* The graphic must tell the truth about the data
