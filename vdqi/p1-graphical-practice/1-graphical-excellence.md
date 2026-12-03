@@ -186,6 +186,25 @@ Playfair published [*The Statistical Breviary*](https://archive.org/details/stat
         * The ascent or descent of this line represent the tax burden experienced by the population
         * Example: can see the excessive tax burden in the British Empire (6th circle from the right)
 
+J.H Lambert thought about abtract ideas in statistical graphics in 1765, 35 years before Playfair's *The Statistical Breviary*, and had a more mathematical perspective than Playfair
+* Correlations between two variables, x and y
+* A straight or curved line may not connect all points, so we connect the points on the plot as is
+* Ex. evaporation rate of water vs. temperature
+
+* By 1800s, any variable that can be quatified can be plotted - it did not alwawys have to have a physical analogy (ex. geography or time) to the real world (ex. lung cancer vs. smoking)
+* Can view correlations between any two variables X, Y, or multivariate data
+* **Phillips Curve**: inflation vs. unemployment
+    * Unemployment rate vs. Consumer Price Index (CPI) p.48
+
+Can also measure experimental observations and compare to theoretical outcomes
+* Experimental results of copper connductivity across different labs/publications vs. theoretical (p49)
+
+Catastophy Theory, Zeeman 1952, plots faces on a 2D plot (plot on the right):
+
+![Fight or flight](images/catastrophy-theory-modeling-dog-fight-flight.png)
+
+Another example: White pine seedling growth vs. amount of calcium (p50)
+
 
 ## Principles of Graphical Excellence
 * Presentation of *interesting* data
