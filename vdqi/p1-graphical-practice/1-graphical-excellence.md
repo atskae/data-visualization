@@ -212,3 +212,42 @@ Another example: White pine seedling growth vs. amount of calcium (p50)
 * Instill the viewer with many ideas with the least amount of time, space, and ink
 * Multivariate data
 * The graphic must tell the truth about the data
+
+
+## Thoughts and Discussion
+Thoughts on Tufte chapter 1
+
+* Never thought about the history of data visualization
+    * Example “the first use case of a bar graph, a pie chart”
+    * Interesting to see which visualization are still used today and which ones are never seen again
+        * Data maps are common
+        * The France train line table I’ve never seen
+        * 🗣️ Why do you think some graphics survived and some did not?
+            * Maybe related to smartphone sizes?
+            * Related to automation/computers?
+    * A lot can be communicated *without* interactivity
+* Limitations of hand-drawn
+* I never see Minard-style maps these days
+* My idea of what a data vis was expanded
+    * Ex. The dog faces, size of plants vs. calcium
+* Playfair had a more artistic/graphic design taste, than Lambert (who is a mathematician)
+* It was not obvious to plot things that were abstract ideas (ex. Tax revenue vs. population), as opposed to geography and physical things
+    * We take it for granted
+* 🗣️ I wonder why he didn’t talk about where the general audience typically encountered graphics (ex. Were newspapers the main source? Or only research papers)
+    * Or was it intuitive when they first came out to the average person (as opposed to a scientist/economist like Lambert/Playfair)
+    * How long did it take for data vis to be a common encounter of everyday life?
+* 🗣️ What was your favorite data vis in this chapter?
+    * Train time by Marey - it was very unusual/new and it took a second to understand but it made senes
+        * It would be a fun puzzle to figure out how to read this with no explanation
+        * I like that he also added an example of what it would look like if a the Express Train was added to this time table
+        * What would the MTA train/subway maps look like in this format?
+* 🗣️ What was the most confusing data vis?
+    * The inflation vs unemployment graph
+    * You rarely see line graphs that go “backwards” (it’s aways unidirectional, left to right)
+    * The train time was slightly confusing but eventually it made sense
+* 🗣️ Why don’t people measure the time it takes for the average person to understand a data vis?
+    * Would be an interesting measure.
+    * Like expose the data vis for the first time, then measure how long it takes to answer certain questions about the data vis
+    * Since Tufte highlighted the time it takes to understand and extract info from a data vis is important
+* 💡 I think quantum should do soothing like the copper conductivity map, except run the same experiment across different qubit devices
+    * And link each research paper to the plot
